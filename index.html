@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html> 
+    <head>
+        <title>Skibidi Sigma Shop</title> 
+
+        <meta charset="UTF-8">
+        <meta name="author" content = "Precious Khyle">
+        <meta name = "viewport" content="width=device-width , initial scale=1.0">
+    </head>
+
+    <body> 
+        <h1> Welcome to the Skibidi Sigma Shop</h1>
+        <form name = "shopping-form" action = "checkout.html" onsubmit = "return validateForm();">
+            <label for = "clientname">Enter your name (or you lose 100000 aura): </label>
+            <input type = "text" name = "clientname" id = "clientname" required>
+    
+            <br><br>
+
+            <label for = "tungtungsahur">How many TUNG-TUNG-TUNG-SAHUR:</label>
+            <input type = "number" name = "tungtungsahur" id = "tungtungsahur" min = "0" step = "1" required>
+
+            <br><br>
+
+            <label for = "alphwerewolftshirt">How many ALPHA-WEREWOLF-TSHIRT:</label>
+            <input type = "number" name = "alphawerewolftshirt" id = "alphawerewolftshirt" min = "0" step = "1" required>
+
+            <br><br>
+
+            <label for = "payment">How much money do you have:</label>
+            <input type = "number" name = "payment" id = "payment" min = "0" step = "0.01" required>
+
+            <br><br>
+            <button type = "submit"> Submit </button>
+            <button type = "reset"> Reset </button> 
+        </form>
+        <script src = "index.js"></script>
+    </body>
+</html>
